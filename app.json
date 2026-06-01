@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Envelope Budget",
+    "slug": "envelope-budget",
+    "scheme": "envelopebudget",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ppprint.envelopebudget"
+    },
+    "android": {
+      "package": "com.ppprint.envelopebudget",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1d2602b0-7e3a-43fd-8e94-e0893b2466b5"
+      }
+    },
+    "owner": "ebie"
+  }
+}
